@@ -10,7 +10,7 @@ import CoinItem from '../../Components/CoinItem';
 export default function Tracker() {
     return (
         <View style={styles.container}>
-            
+            <Text>a</Text>
         </View>
     )
 }

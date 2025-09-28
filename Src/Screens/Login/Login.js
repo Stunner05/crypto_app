@@ -6,12 +6,17 @@ import { styles } from './Style'
 import Header from '../../Components/Header/Header'
 import CustomButton from '../../Components/CustomButton'
 // import CustomInput from '../../Components/CustomInput/CustomInput'
+import ResetPassword from '../ResetPassword/ResetPassword'
 
 
 
 
 
 export default function Login({ navigation }) {
+    
+    const gotoResetPassword = () => {
+        navigation.navigate("ResetPassword")
+    }
     const gotoDashboard = () => {
         navigation.navigate("Dashboard")
     }
@@ -21,8 +26,15 @@ export default function Login({ navigation }) {
     return (
         <View style={styles.container}>
             {/* <image source={}/>  */}
-            <TextInput placeholder='UserName' style={styles.text} />
-            <TextInput placeholder='Password' style={styles.text2} />
+            <TextInput
+                placeholder='UserName'
+                style={styles.text}
+            />
+            <TextInput
+                placeholder='Password'
+                style={styles.text2}
+                secureTextEntry={true}
+            />
             <View>
                 {/* <Header /> */}
             </View>
@@ -35,7 +47,9 @@ export default function Login({ navigation }) {
                     <Text style={{ fontSize: 20, color: "white" }}>Login</Text>
                 </Pressable>
                 <View style={styles.ForgotSign}>
-                    <Text style={{ color: "grey", fontSize: 15 }}>Forgot Password?</Text>
+                    <Pressable onPress={gotoResetPassword}>
+                        <Text style={{ color: "grey", fontSize: 15 }}>Forgot Password?</Text>
+                    </Pressable>
                 </View>
                 <CustomButton
                     icon="sc-facebook"

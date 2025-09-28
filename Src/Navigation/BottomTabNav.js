@@ -11,7 +11,7 @@ import Purse from "@expo/vector-icons/SimpleLineIcons"
 import Xchange from "@expo/vector-icons/FontAwesome"
 import CreditCard from "@expo/vector-icons/EvilIcons"
 import Person from "@expo/vector-icons/Ionicons";
-import Trade from '../Screens/Trade/Trade'
+import Search from '../Screens/Trade/Trade'
 import Cards from '../Screens/Card/Cards'
 
 Stack = createNativeStackNavigator();
@@ -34,8 +34,8 @@ function HomeScreen() {
 
             />
             <Stack.Screen
-                name="Trade1"
-                component={Trade}
+                name="Search1"
+                component={Search}
                 options={{ headerShown: false }}
 
             />
@@ -72,8 +72,8 @@ function WalletScreen() {
 
             />
             <Stack.Screen
-                name="Trade2"
-                component={Trade}
+                name="Search2"
+                component={Search}
                 options={{ headerShown: false }}
 
             />
@@ -92,12 +92,12 @@ function WalletScreen() {
     )
 
 }
-function TradeScreen() {
+function SearchScreen() {
     return (
         <Stack.Navigator>
             <Stack.Screen
-                name="Trade3"
-                component={Trade}
+                name="Search3"
+                component={Search}
                 options={{ headerShown: false }}
 
             />
@@ -152,8 +152,8 @@ function ProfileScreen() {
                 options={{ headerShown: false }}
             />
             <Stack.Screen
-                name="Trade4"
-                component={Trade}
+                name="Search4"
+                component={Search}
                 options={{ headerShown: false }}
 
             />
@@ -185,8 +185,8 @@ function CardScreen() {
 
             />
             <Stack.Screen
-                name="Trade12"
-                component={Trade}
+                name="Search12"
+                component={Search}
                 options={{ headerShown: false }}
 
             />
@@ -250,8 +250,8 @@ export default function BottomTabNav() {
 
             />
             <Tab.Screen
-                name="Trade"
-                component={TradeScreen}
+                name="search"
+                component={Search}
                 options={{
                     headerShown: false,
                     tabBarIcon: ({ focused }) => (

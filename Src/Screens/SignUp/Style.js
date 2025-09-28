@@ -4,7 +4,9 @@ export const styles= StyleSheet.create({
     container:{
         // justifyContent: "center",
         alignItems: 'center',
-        padding: 20
+        padding: 20, 
+
+
     },
     text: {
             margin: 10,

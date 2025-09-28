@@ -7,7 +7,9 @@ import SignUp from './Src/Screens/SignUp/SignUp';
 import Dashboard from './Src/Screens/Dashboard/Dashboard';
 import BottomTabNav from './Src/Navigation/BottomTabNav';
 import Tracker from './Src/Screens/Tracker/Tracker';
-
+import ResetPassword from './Src/Screens/ResetPassword/ResetPassword';
+import Search from './Src/Screens/Trade/Trade';
+// import ConfirmEmail from './Src/Screens/ConfirmEmail/ConfirmEmail';
 
 const Stack = createNativeStackNavigator();
 
@@ -21,6 +23,10 @@ export default function App() {
         <Stack.Screen name="Login" component={Login} options={{headerShown: false}} />
         <Stack.Screen name="Dashboard" component={BottomTabNav} options={{headerShown: false}} />
         <Stack.Screen name="SignUp" component={SignUp} options={{headerShown: false}} />
+        {/* <Stack.Screen name="ConfirmEmail" component={ConfirmEmail} options={{headerShown: false}} /> */}
+        <Stack.Screen name="ResetPassword" component={ResetPassword} options={{headerShown: false}} />
+        <Stack.Screen name="Search" component={BottomTabNav} options={{headerShown: false}} />
+        
 
         
 
